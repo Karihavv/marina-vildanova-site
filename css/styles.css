@@ -615,7 +615,6 @@ p { margin: 0 0 1em; }
 }
 a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px); }
 .contact-pill--soon { opacity: 0.5; cursor: default; }
-.footer__phone { font-size: 0.92rem; text-decoration-color: var(--sage); text-underline-offset: 3px; align-self: flex-start; }
 
 .footer__bottom {
   display: flex;
