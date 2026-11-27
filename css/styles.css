@@ -314,7 +314,7 @@ p { margin: 0 0 1em; }
 .outcome__list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 8px; height: 8px; border-radius: 50%; background: var(--sage); }
 
 /* ---------- 3. Форматы ---------- */
-.products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.products { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .product {
   display: flex;
   flex-direction: column;
@@ -327,7 +327,23 @@ p { margin: 0 0 1em; }
 .product:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(34, 48, 47, 0.08); }
 .product h3 { font-size: 1.5rem; margin-bottom: 0.4em; }
 .product__lead { color: var(--muted); font-size: 0.97rem; flex-grow: 1; margin-bottom: 1.2em; }
-.product--accent { border: 2px solid var(--sage); }
+.product__live {
+  margin: 14px 0 0;
+  padding-left: 16px;
+  border-left: 3px solid var(--sage);
+  font-size: 0.9rem;
+  color: var(--sage-deep);
+  font-weight: 500;
+}
+
+/* Прогулка внутри окна «Коучинг» */
+.dlg__live {
+  margin-top: 28px;
+  padding: 22px 22px 6px;
+  border-radius: var(--radius);
+  background: var(--sec);
+}
+.dlg__live h4 { margin-top: 0; }
 
 /* Метка формата: онлайн / вживую / группа */
 .product__tag {
@@ -655,7 +671,6 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   .nav { gap: 20px; }
   .principles { grid-template-columns: repeat(2, 1fr); }
   .requests { grid-template-columns: 1fr 1fr; }
-  .products { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 960px) {
