@@ -614,7 +614,6 @@ p { margin: 0 0 1em; }
   transition: background 0.25s, transform 0.25s;
 }
 a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px); }
-.contact-pill--soon { opacity: 0.5; cursor: default; }
 
 .footer__bottom {
   display: flex;
