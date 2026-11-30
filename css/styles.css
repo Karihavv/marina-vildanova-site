@@ -532,20 +532,44 @@ p { margin: 0 0 1em; }
 .review figcaption b { color: var(--petrol); }
 .about__text p:last-child { margin-bottom: 0; }
 
-/* ---------- 6. Опыт ---------- */
-
-.experience { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
-.edu-list { list-style: none; padding: 0; margin: 0 0 28px; }
-.edu-list li {
-  padding: 16px 0;
-  border-top: 1px solid var(--line-dark);
+/* ---------- 6. Образование ---------- */
+.edu-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.edu-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  border-radius: var(--radius);
+  background: var(--dark-soft);
 }
-.edu-list strong {
-  display: block;
-  color: var(--ivory);
+.edu-card h3 { font-size: 1.45rem; margin-bottom: 0.3em; }
+.edu-card__school { margin: 0; color: var(--on-dark); font-size: 0.95rem; }
+.edu-card__note { margin: 12px 0 0; font-size: 0.88rem; color: rgba(227, 234, 231, 0.75); }
+.edu-card__doc {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 18px 0 2px;
+  border: 0;
+  border-bottom: 1.5px solid var(--clay-light);
+  background: none;
+  font: inherit;
   font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--ivory);
+  cursor: pointer;
 }
-.edu-list span { font-size: 0.95rem; }
+.edu-card__doc::after { content: " →"; }
+.edu-more { margin-top: 32px; }
+
+/* Светлый вариант карточек (страница «Подробнее обо мне») */
+.edu-cards--light .edu-card { background: var(--white); border: 1px solid var(--line); }
+.edu-cards--light .edu-card__school { color: var(--muted); }
+.edu-cards--light .edu-card__note { color: var(--muted); }
+.edu-cards--light .edu-card__doc { color: var(--petrol); border-bottom-color: var(--sage); }
+
+/* Окно со сканами документов */
+.dlg--doc { width: min(920px, calc(100% - 32px)); }
+.dlg--doc h3 { margin-bottom: 20px; padding-right: 40px; }
+.dlg--doc img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); margin-bottom: 16px; }
 
 /* ---------- 7. Установочная встреча ---------- */
 .meeting {
@@ -688,6 +712,73 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
 .story__back::before { content: "←"; }
 .story__cta { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 14px; }
 
+/* ---------- Страница «Подробнее обо мне» ---------- */
+.more { padding: 48px 0 96px; }
+.more__inner { max-width: 880px; }
+.more h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin-bottom: 0.25em; }
+.more__lead { font-size: 1.15rem; color: var(--muted); margin-bottom: 0; }
+.more__section { margin-top: 64px; }
+.more__section h2 { font-size: clamp(1.75rem, 3vw, 2.2rem); color: var(--sage-deep); }
+.more__section > p { color: var(--muted); max-width: 44em; }
+.more__video { aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: var(--sec); }
+.more__video iframe { width: 100%; height: 100%; border: 0; }
+.more__quiet { margin: 18px 0 20px; font-size: 0.92rem; color: var(--muted); }
+
+.career { list-style: none; margin: 0; padding: 0; }
+.career li {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 4px 24px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.career li:last-child { border-bottom: 1px solid var(--line); }
+.career__years { font-size: 0.92rem; color: var(--clay-text); font-weight: 600; font-variant-numeric: lining-nums; padding-top: 2px; }
+.career__role { color: var(--muted); }
+.career__role b { display: block; color: var(--petrol); font-weight: 600; }
+
+.edu-cards--two { grid-template-columns: repeat(2, 1fr); }
+
+.trainings { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; }
+.trainings li { padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+.trainings b { display: block; color: var(--petrol); font-weight: 600; }
+.trainings-group { margin-top: 28px; }
+.trainings-group h3 { font-size: 1.35rem; margin-bottom: 8px; color: var(--petrol); }
+
+.tg-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 36px;
+  border-radius: var(--radius);
+  background: var(--sage-deep);
+  color: var(--white);
+  text-decoration: none;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.tg-card:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(34, 48, 47, 0.15); }
+.tg-card__label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+.tg-card__name { font-family: var(--font-serif); font-size: clamp(1.9rem, 3.4vw, 2.5rem); font-weight: 600; line-height: 1.15; }
+.tg-card__text { font-size: 1.05rem; max-width: 34em; }
+.tg-card__btn {
+  align-self: flex-start;
+  margin-top: 12px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--ivory);
+  color: var(--petrol);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+  .more { padding: 24px 0 64px; }
+  .more__section { margin-top: 48px; }
+  .career li { grid-template-columns: 1fr; }
+  .edu-cards--two, .trainings { grid-template-columns: 1fr; }
+  .tg-card { padding: 28px 22px; }
+}
+
 /* ---------- Плавное появление ---------- */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s ease, transform 0.8s ease; }
 .reveal.is-visible { opacity: 1; transform: none; }
@@ -705,6 +796,7 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
 @media (max-width: 1080px) {
   .nav { gap: 20px; }
   .requests { grid-template-columns: 1fr 1fr; }
+  .edu-cards { grid-template-columns: 1fr; max-width: 640px; }
   .reviews { grid-template-columns: 1fr; max-width: 640px; }
 }
 
@@ -735,7 +827,6 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   .hero__caption { display: block; }
   .hero__inner,
   .about__inner,
-  .experience,
   .meeting,
   .outcome { grid-template-columns: 1fr; gap: 48px; }
   .outcome { gap: 36px; }

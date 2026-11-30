@@ -16,7 +16,7 @@
   <link rel="preload" href="fonts/cormorant-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fonts/fonts.css">
-  <link rel="stylesheet" href="css/styles.css?v=13">
+  <link rel="stylesheet" href="css/styles.css?v=15">
 
   <script type="application/ld+json">
   {
@@ -47,7 +47,7 @@
         <a href="#approach">Принципы</a>
         <a href="#formats">Форматы</a>
         <a href="#about">Обо мне</a>
-        <a href="#experience">Опыт</a>
+        <a href="#experience">Образование</a>
         <a href="#faq">Вопросы</a>
         <a href="#meeting" class="nav__cta">Записаться</a>
       </nav>
@@ -384,6 +384,7 @@
             я никогда не делаю ничего за человека — просто остаюсь рядом, пока он пробует,
             сомневается и находит своё.
           </p>
+          <a href="about.html" class="link-arrow">Подробнее обо мне</a>
         </div>
       </div>
     </section>
@@ -409,61 +410,37 @@
       </div>
     </section>
 
-    <!-- ============ 6. ОПЫТ И ОБРАЗОВАНИЕ ============ -->
+    <!-- ============ 6. ОБРАЗОВАНИЕ ============ -->
+    <!-- Карточка с кнопкой «Документы» открывает окно со сканами (<dialog id="dlg-doc-…">).
+         Когда появится скан: положить в images/diplomas/ и добавить кнопку + окно по образцу нейроинтеграции. -->
     <section class="section section--dark" id="experience">
       <div class="container">
-        <h2 class="section-title reveal">Опыт и образование</h2>
-      </div>
-      <div class="container">
-
-
-        <div class="experience">
-          <div class="experience__col reveal">
-            <h3>Образование</h3>
-            <ul class="edu-list">
-              <li>
-                <strong>MBA</strong>
-                <span>Институт СМАРТ, проект Сколково</span>
-              </li>
-              <li>
-                <strong>Коучинг, программа ICF Level 2</strong>
-                <span>Институт СМАРТ, проект Сколково</span>
-              </li>
-              <li>
-                <strong>Метод нейроинтеграции для профессиональной деятельности</strong>
-                <span>Neurointegration Institute, профессиональная переподготовка</span>
-              </li>
-              <li>
-                <strong>Провизор</strong>
-                <span>Санкт-Петербургская государственная химико-фармацевтическая академия</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="experience__col reveal">
-            <h3>Ключевые программы</h3>
-            <ul class="edu-list">
-              <li>
-                <strong>Transition Leadership Workshop</strong>
-                <span>Summit Leadership Partners — лидерство в период перемен</span>
-              </li>
-              <li>
-                <strong>The 7 Habits of Highly Effective People</strong>
-                <span>FranklinCovey</span>
-              </li>
-              <li>
-                <strong>Effective Sales Leadership</strong>
-                <span>Mercuri International</span>
-              </li>
-              <li>
-                <strong>Финансы для нефинансовых менеджеров</strong>
-                <span>Mercuri International</span>
-              </li>
-            </ul>
-            <a href="https://www.linkedin.com/in/marina-vildanova/" class="link-arrow link-arrow--light" target="_blank" rel="noopener">Весь опыт — в LinkedIn</a>
-          </div>
+        <h2 class="section-title reveal">Образование</h2>
+        <div class="edu-cards">
+          <article class="edu-card reveal">
+            <h3>Метод нейроинтеграции</h3>
+            <p class="edu-card__school">Neurointegration Institute</p>
+            <p class="edu-card__note">Neurointegration Expert (NIE), 125 часов · программа аккредитована ICF · 2024</p>
+            <button class="edu-card__doc" type="button" data-open="dlg-doc-neuro">Документы</button>
+          </article>
+          <article class="edu-card reveal">
+            <h3>Коучинг, программа ICF Level&nbsp;2</h3>
+            <p class="edu-card__school">Институт СМАРТ, проект Сколково</p>
+          </article>
+          <article class="edu-card reveal">
+            <h3>MBA</h3>
+            <p class="edu-card__school">Институт СМАРТ, проект Сколково</p>
+          </article>
         </div>
+        <a href="about.html" class="link-arrow link-arrow--light edu-more">Опыт работы, тренинги и всё образование</a>
       </div>
+
+      <dialog class="dlg dlg--doc" id="dlg-doc-neuro" aria-label="Документы: метод нейроинтеграции">
+        <button class="dlg__close" type="button" aria-label="Закрыть">×</button>
+        <h3>Метод нейроинтеграции</h3>
+        <img src="images/diplomas/neurointegration-expert.jpg" alt="Сертификат Neurointegration Expert (NIE), Neurointegration Institute, 2024" width="1200" height="897" loading="lazy">
+        <img src="images/diplomas/neurointegration-udostoverenie.jpg" alt="Удостоверение о повышении квалификации «Метод нейроинтеграции для профессиональной деятельности», 2024" width="1200" height="850" loading="lazy">
+      </dialog>
     </section>
 
     <!-- ============ 7. ЗАПИСАТЬСЯ (установочная встреча) ============ -->
@@ -614,7 +591,7 @@
       </div>
       <!-- Реквизиты: замените ХХХХХХ на данные -->
       <p class="footer__legal">
-        Вильданова Марина ХХХХХХ · Самозанятая (налог на профессиональный доход) · ИНН ХХХХХХХХХХХХ · ХХХХХХ@ХХХХХХ
+        Вильданова Марина Константиновна · Самозанятая (налог на профессиональный доход) · ИНН ХХХХХХХХХХХХ · ХХХХХХ@ХХХХХХ
       </p>
     </div>
   </footer>
