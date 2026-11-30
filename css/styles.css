@@ -488,7 +488,10 @@ p { margin: 0 0 1em; }
 .trust__label { margin: 0; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 .trust__logos { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 20px 56px; flex-wrap: wrap; }
 .trust__logos li { font-size: 1.15rem; font-weight: 600; color: #8A9391; letter-spacing: 0.01em; }
-.trust__logos img { height: 30px; width: auto; filter: grayscale(1); opacity: 0.6; }
+.trust__logos img { width: auto; filter: grayscale(1) brightness(0.55); opacity: 0.55; }
+.trust__logos .logo-pfizer { height: 42px; }
+.trust__logos .logo-jnj { height: 19px; }
+.trust__logos .logo-essilor { height: 18px; }
 
 /* ---------- Отзывы ---------- */
 .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -739,7 +742,9 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   .hero { padding: 20px 0 52px; }
   .trust__inner { justify-content: flex-start; }
   .trust__logos { gap: 12px 28px; }
-  .trust__logos li { font-size: 1rem; }
+  .trust__logos .logo-pfizer { height: 28px; }
+  .trust__logos .logo-jnj { height: 15px; }
+  .trust__logos .logo-essilor { height: 14px; }
   .review { padding: 26px 22px; }
   .hero__lead { font-size: 1.08rem; }
   .hero__tagline { font-size: 1.2rem; }
