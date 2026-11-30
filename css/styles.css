@@ -872,6 +872,7 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   .container { padding: 0 16px; }
   .section { padding-top: 52px; padding-bottom: 52px; }
   .section__head { margin-bottom: 28px; }
+  .section__sub { font-size: 1rem; }
   .hero { padding: 20px 0 44px; }
   .hero__trust { margin-top: 24px; padding-top: 16px; gap: 10px; }
   .trust__label { font-size: 0.68rem; }
