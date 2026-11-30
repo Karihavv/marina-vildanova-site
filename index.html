@@ -16,7 +16,7 @@
   <link rel="preload" href="fonts/cormorant-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fonts/fonts.css">
-  <link rel="stylesheet" href="css/styles.css?v=10">
+  <link rel="stylesheet" href="css/styles.css?v=13">
 
   <script type="application/ld+json">
   {
@@ -57,6 +57,8 @@
   <main>
 
     <!-- ============ 1. ПЕРВЫЙ ЭКРАН ============ -->
+    <!-- Цитата стоит дважды: на компьютере видна та, что в тексте (hero__quote),
+         на телефоне — та, что под фото (hero__caption). Меняя текст, правьте обе. -->
     <section class="hero">
       <div class="container hero__inner">
         <div class="hero__text">
@@ -66,35 +68,29 @@
             Помогаю руководителям, предпринимателям и тем, кто стоит перед выбором,
             найти свой следующий шаг — в работе и в жизни.
           </p>
-          <p class="hero__tagline">
-            Можно не знать наверняка и ошибаться. Я буду рядом, а шаги и успехи — ваши.
-          </p>
+          <blockquote class="hero__quote">Я верю, что в каждом уже есть ответы. Моя задача — создать пространство, где можно снова услышать себя.</blockquote>
           <div class="hero__buttons">
             <a href="#meeting" class="btn btn--primary">Записаться на бесплатную встречу</a>
             <a href="#formats" class="btn btn--ghost">Форматы и стоимость</a>
           </div>
-          <ul class="hero__facts">
-            <li><strong>Более 20 лет</strong> в международных компаниях</li>
-            <li><strong>Коучинг</strong> по стандартам ICF</li>
-            <li><strong>Онлайн</strong> и в Санкт-Петербурге</li>
-          </ul>
+          <p class="hero__meta">Коучинг по стандартам ICF · онлайн и в Санкт-Петербурге</p>
+          <!-- Опыт в компаниях -->
+          <div class="hero__trust">
+            <p class="trust__label">Более 20 лет в международных компаниях</p>
+            <ul class="trust__logos">
+              <li><img src="images/logos/pfizer.svg" alt="Pfizer" class="logo-pfizer"></li>
+              <li><img src="images/logos/jnj.svg" alt="Johnson &amp; Johnson" class="logo-jnj"></li>
+              <li><img src="images/logos/essilorluxottica.svg" alt="EssilorLuxottica" class="logo-essilor"></li>
+            </ul>
+          </div>
         </div>
         <div class="hero__visual">
-          <!-- Временный визуал. Когда будет фотосессия: images/hero.jpg (вертикальное фото 4:5) -->
-          <img src="images/mountains.svg" alt="" width="600" height="750">
+          <div class="hero__photo">
+            <!-- Временный визуал. Когда будет фото: images/hero.jpg (вертикальное 4:5) -->
+            <img src="images/mountains.svg" alt="" width="600" height="750">
+          </div>
+          <p class="hero__caption">Я верю, что в каждом уже есть ответы. Моя задача — создать пространство, где можно снова услышать себя.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- ============ Полоса доверия: компании ============ -->
-    <section class="trust" aria-label="Опыт работы в компаниях">
-      <div class="container trust__inner">
-        <p class="trust__label">Опыт работы в компаниях</p>
-        <ul class="trust__logos">
-          <li><img src="images/logos/pfizer.svg" alt="Pfizer" class="logo-pfizer" loading="lazy"></li>
-          <li><img src="images/logos/jnj.svg" alt="Johnson &amp; Johnson" class="logo-jnj" loading="lazy"></li>
-          <li><img src="images/logos/essilorluxottica.svg" alt="EssilorLuxottica" class="logo-essilor" loading="lazy"></li>
-        </ul>
       </div>
     </section>
 
@@ -369,8 +365,7 @@
         <div class="about__text reveal">
           <figure class="about__quote">
             <blockquote>
-              Я верю, что каждый человек уже целен. Внутри есть и сила, и мудрость, и ответы.
-              Моя задача — создать пространство, где можно снова услышать себя.
+              Можно не знать наверняка и ошибаться. Я буду рядом, а шаги и успехи — ваши.
             </blockquote>
           </figure>
           <p class="section__lead">Всю жизнь помогаю людям расти</p>

@@ -228,7 +228,7 @@ p { margin: 0 0 1em; }
 .section__sub { font-size: 1.1rem; color: var(--muted); }
 
 /* ---------- 1. Первый экран ---------- */
-.hero { padding: 56px 0 104px; }
+.hero { padding: 48px 0 72px; }
 .hero__inner {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
@@ -240,38 +240,53 @@ p { margin: 0 0 1em; }
   font-size: 1.2rem;
   color: var(--muted);
   max-width: 32em;
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.6rem;
 }
-.hero__tagline {
+/* Цитата: на компьютере — в тексте, на телефоне — под фото */
+.hero__quote {
+  margin: 0 0 2rem;
+  padding-left: 20px;
+  border-left: 3px solid var(--clay);
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 500;
-  font-size: clamp(1.45rem, 2.4vw, 1.8rem);
-  line-height: 1.35;
+  font-size: clamp(1.3rem, 1.9vw, 1.5rem);
+  line-height: 1.4;
+  color: var(--petrol);
+  max-width: 26em;
+}
+.hero__caption {
+  display: none;
+  margin: 28px auto 0;
+  max-width: 22em;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.2rem;
+  line-height: 1.45;
   color: var(--clay-text);
-  max-width: 24em;
-  margin-bottom: 2.2rem;
 }
-.hero__buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 2.5rem; }
-.hero__facts {
-  list-style: none;
-  padding: 0; margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 32px;
-  font-size: 0.92rem;
-  color: var(--muted);
+.hero__caption::before {
+  content: "“";
+  display: block;
+  font-size: 2.6rem;
+  line-height: 0.6;
+  color: var(--clay);
+  margin-bottom: 4px;
 }
-.hero__facts strong { color: var(--petrol); font-weight: 600; }
+.hero__buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 1.1rem; }
+.hero__meta { font-size: 0.9rem; color: var(--muted); margin: 0; }
 .hero__visual { position: relative; }
-.hero__visual img,
+.hero__photo img,
 .about__photo img {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: 280px 280px var(--radius) var(--radius); /* арка сверху */
 }
-.hero__visual::before {
+.hero__photo { position: relative; }
+.hero__photo::before {
   content: "";
   position: absolute;
   inset: 24px -24px -24px 24px;
@@ -483,15 +498,13 @@ p { margin: 0 0 1em; }
 }
 
 /* ---------- Полоса доверия: компании ---------- */
-.trust { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 26px 0; }
-.trust__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px 40px; flex-wrap: wrap; }
+.hero__trust { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .trust__label { margin: 0; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-.trust__logos { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 20px 56px; flex-wrap: wrap; }
-.trust__logos li { font-size: 1.15rem; font-weight: 600; color: #8A9391; letter-spacing: 0.01em; }
+.trust__logos { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 16px 40px; flex-wrap: wrap; }
 .trust__logos img { width: auto; filter: grayscale(1) brightness(0.55); opacity: 0.55; }
-.trust__logos .logo-pfizer { height: 42px; }
-.trust__logos .logo-jnj { height: 19px; }
-.trust__logos .logo-essilor { height: 18px; }
+.trust__logos .logo-pfizer { height: 34px; }
+.trust__logos .logo-jnj { height: 16px; }
+.trust__logos .logo-essilor { height: 15px; }
 
 /* ---------- Отзывы ---------- */
 .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -717,7 +730,9 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   .nav a::after { display: none; }
   .nav__cta { margin-top: 16px; text-align: center; border-bottom: 0 !important; }
 
-  .hero { padding: 32px 0 72px; }
+  .hero { padding: 32px 0 56px; }
+  .hero__quote { display: none; }
+  .hero__caption { display: block; }
   .hero__inner,
   .about__inner,
   .experience,
@@ -725,7 +740,7 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   .outcome { grid-template-columns: 1fr; gap: 48px; }
   .outcome { gap: 36px; }
   .hero__visual { max-width: 420px; margin: 0 auto; width: 100%; }
-  .hero__visual::before { inset: 16px -12px -16px 12px; }
+  .hero__photo::before { inset: 16px -12px -16px 12px; }
   .about__photo { max-width: 380px; }
   .section { padding-top: 64px; padding-bottom: 64px; }
   .meeting { padding: 44px 32px; }
@@ -739,15 +754,15 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   .container { padding: 0 16px; }
   .section { padding-top: 52px; padding-bottom: 52px; }
   .section__head { margin-bottom: 28px; }
-  .hero { padding: 20px 0 52px; }
-  .trust__inner { justify-content: flex-start; }
-  .trust__logos { gap: 12px 28px; }
-  .trust__logos .logo-pfizer { height: 28px; }
-  .trust__logos .logo-jnj { height: 15px; }
-  .trust__logos .logo-essilor { height: 14px; }
+  .hero { padding: 20px 0 44px; }
+  .hero__trust { margin-top: 24px; padding-top: 16px; gap: 10px; }
+  .trust__label { font-size: 0.68rem; }
+  .trust__logos { gap: 18px; flex-wrap: nowrap; width: 100%; justify-content: space-between; }
+  .trust__logos .logo-pfizer { height: 22px; }
+  .trust__logos .logo-jnj { height: 11px; }
+  .trust__logos .logo-essilor { height: 10px; }
   .review { padding: 26px 22px; }
   .hero__lead { font-size: 1.08rem; }
-  .hero__tagline { font-size: 1.2rem; }
   .hero__visual { max-width: 300px; }
   .about__photo { max-width: 300px; }
   .products,
