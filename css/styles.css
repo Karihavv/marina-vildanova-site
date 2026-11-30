@@ -763,6 +763,7 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   transition: transform 0.25s, box-shadow 0.25s;
 }
 .tg-card:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(34, 48, 47, 0.15); }
+.faq-channel { margin-top: 56px; }
 .tg-card__body { display: flex; flex-direction: column; gap: 8px; }
 .tg-card__avatar {
   flex-shrink: 0;
