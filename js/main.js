@@ -70,6 +70,15 @@
     });
   });
 
+  // --- Круглая кнопка Telegram прячется над подвалом (там свои кнопки) ---
+  var fab = document.querySelector('.fab');
+  var footer = document.querySelector('.footer');
+  if (fab && footer && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      fab.classList.toggle('is-hidden', entries[0].isIntersecting);
+    }).observe(footer);
+  }
+
   // Без IntersectionObserver просто показываем всё
   if (!('IntersectionObserver' in window)) {
     document.documentElement.classList.add('no-js');
