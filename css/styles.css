@@ -851,6 +851,14 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
   .outcome { gap: 36px; }
   .hero__visual { max-width: 420px; margin: 0 auto; width: 100%; }
   .hero__photo::before { inset: 16px -12px -16px 12px; }
+  /* Телефон и планшет: текст → фото → цитата → кнопки → ICF → опыт в компаниях */
+  .hero__inner { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .hero__text { display: contents; }
+  .hero__text > * { order: 1; }
+  .hero__visual { order: 2; margin-top: 8px; }
+  .hero__buttons { order: 3; margin-top: 28px; }
+  .hero__meta { order: 4; margin-top: 4px; }
+  .hero__trust { order: 5; }
   .about__photo { max-width: 380px; }
   .section { padding-top: 64px; padding-bottom: 64px; }
   .meeting { padding: 44px 32px; }
