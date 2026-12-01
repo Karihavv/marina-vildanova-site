@@ -781,6 +781,7 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
 .tg-card__mono { font-family: var(--font-serif); font-size: 4rem; font-weight: 600; color: var(--white); line-height: 1; }
 .tg-card__label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
 .tg-card__name { font-family: var(--font-serif); font-size: clamp(1.9rem, 3.4vw, 2.5rem); font-weight: 600; line-height: 1.15; }
+.tg-card__personal { font-family: var(--font-serif); font-style: italic; font-weight: 500; font-size: clamp(1.15rem, 1.8vw, 1.3rem); line-height: 1.45; max-width: 34em; margin: 4px 0 4px; padding-left: 16px; border-left: 2px solid var(--clay-light); }
 .tg-card__text { font-size: 1.05rem; max-width: 34em; }
 .tg-card__btn {
   align-self: flex-start;
