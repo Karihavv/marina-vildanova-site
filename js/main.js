@@ -70,6 +70,21 @@
     });
   });
 
+  // --- Отзывы: длинные сворачиваются, кнопка «Читать полностью» ---
+  document.querySelectorAll('.review').forEach(function (review) {
+    var text = review.querySelector('blockquote');
+    var btn = review.querySelector('.review__more');
+    if (!text || !btn) return;
+    review.classList.add('is-clamped');
+    if (text.scrollHeight <= text.clientHeight + 4) { review.classList.remove('is-clamped'); return; }
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var open = review.classList.toggle('is-clamped') === false;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'Свернуть' : 'Читать полностью';
+    });
+  });
+
   // --- Круглая кнопка Telegram прячется над подвалом (там свои кнопки) ---
   var fab = document.querySelector('.fab');
   var footer = document.querySelector('.footer');

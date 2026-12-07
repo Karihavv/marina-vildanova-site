@@ -22,7 +22,7 @@
   <link rel="preload" href="fonts/cormorant-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fonts/fonts.css">
-  <link rel="stylesheet" href="css/styles.css?v=31">
+  <link rel="stylesheet" href="css/styles.css?v=34">
 
   <script type="application/ld+json">
   {
@@ -395,22 +395,35 @@
       </div>
     </section>
 
-    <!-- ============ Отзывы (шаблон: замените ХХХХХХ на текст и подпись) ============ -->
+    <!-- ============ Отзывы. Новый отзыв — скопировать <figure class="review">…</figure> ============ -->
     <section class="section section--tinted" id="reviews">
       <div class="container">
         <h2 class="section-title reveal">Что говорят те, с кем я работала</h2>
         <div class="reviews">
           <figure class="review reveal">
-            <blockquote>ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ</blockquote>
-            <figcaption><b>Имя</b>, должность</figcaption>
+            <blockquote>
+              <p>Мариночка, благодарю тебя за глубокую стратегическую сессию! Спасибо, что напомнила о долгосрочном планировании: в последнее время я планировала только на короткий срок — и в итоге так и не оказывалась там, где хотела, потому что тушила пожары текучки.</p>
+              <p>Очень ценно взглянуть на себя через 10 лет и понять, на чём делать акцент и где держать фокус. Благодарю за профессионализм, за точные вопросы — не всегда удобные, но нужные — и за безграничную веру в клиента!</p>
+            </blockquote>
+            <button class="review__more" type="button" aria-expanded="false" hidden>Читать полностью</button>
+            <figcaption><b>Лариса Бенц</b>, трансформационный коуч, Франкфурт-на-Майне</figcaption>
           </figure>
           <figure class="review reveal">
-            <blockquote>ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ</blockquote>
-            <figcaption><b>Имя</b>, должность</figcaption>
+            <blockquote>
+              <p>Я пришла с запросом на профессиональное развитие: нужно было определиться, что делать дальше. Было ощущение, что я распыляю силы на задачи, которые не помогают расти, — и от этого постоянная неудовлетворённость.</p>
+              <p>Я изменила отношение к тому, что делаю, увидела в этом другие смыслы. Смогла отделить то, что мне действительно нравится, от представлений «как это должно выглядеть» — и пойти в развитие через удовольствие, а не через напряжение и сопротивление.</p>
+              <p>Мне было спокойно: я чувствовала, что в надёжных руках и могу довериться тебе и процессу, хотя вначале немного волновалась.</p>
+            </blockquote>
+            <button class="review__more" type="button" aria-expanded="false" hidden>Читать полностью</button>
+            <figcaption><b>Татьяна</b>, коллега, Москва</figcaption>
           </figure>
           <figure class="review reveal">
-            <blockquote>ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ ХХХХХХ</blockquote>
-            <figcaption><b>Имя</b>, должность</figcaption>
+            <blockquote>
+              <p>До знакомства с тобой мне казалось, что я вполне состоялась как профессионал: серьёзные успехи в бизнесе, уважение и признание коллег. Наша встреча и совместная работа оказались судьбоносными, как бы пафосно это ни звучало.</p>
+              <p>Очень скоро я поняла, что «звезда» в нашей паре точно не я. Это открытие не разочаровало, а дало мощный стимул развиваться как менеджеру и как человеку. Прекрасно иметь в жизни такой пример — и знать, что есть к кому обратиться с любым вопросом. Горжусь!</p>
+            </blockquote>
+            <button class="review__more" type="button" aria-expanded="false" hidden>Читать полностью</button>
+            <figcaption><b>Светлана</b>, коллега по Johnson&nbsp;&amp;&nbsp;Johnson, Германия</figcaption>
           </figure>
         </div>
       </div>
@@ -625,7 +638,7 @@
         </span>
         <span>Онлайн и в Санкт-Петербурге</span>
       </div>
-      <!-- Реквизиты: замените ХХХХХХ на данные -->
+      <!-- Реквизиты -->
       <p class="footer__legal">
         Вильданова Марина Константиновна · Самозанятая (налог на профессиональный доход) · ИНН 781705221307 · <a href="mailto:marvil@list.ru">marvil@list.ru</a>
       </p>
@@ -637,6 +650,6 @@
     <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>
   </a>
 
-  <script src="js/main.js?v=4"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>
