@@ -768,6 +768,8 @@ a.contact-pill:hover { background: var(--clay-hover); transform: translateY(-2px
 .trainings { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; }
 .trainings li { padding: 14px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
 .trainings b { display: block; color: var(--petrol); font-weight: 600; }
+.trainings__ru { display: block; color: var(--petrol); font-size: 0.875rem; margin-bottom: 2px; }
+.edu-card__ru { font-family: var(--font-sans); font-size: 0.875rem; font-weight: 400; opacity: 0.8; }
 .trainings-group { margin-top: 28px; }
 .trainings-group h3 { font-size: 1.35rem; margin-bottom: 8px; color: var(--petrol); }
 
